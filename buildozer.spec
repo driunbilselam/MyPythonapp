@@ -10,8 +10,10 @@ source.include_exts = py,png,jpg,kv
 
 version = 1.0
 
-requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0
-
+requirements = python3,kivy==2.3.0
+p4a.branch = v2024.01.21
+android.ndk = 25b
+android.archs = arm64-v8a
 orientation = portrait
 fullscreen = 0
 
